@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Greetings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Personalized Greeting</h1>
+
+        <label>Enter your name:</label>
+        <input type="text" id="username" placeholder="Your name">
+
+        <label>Your mood:</label>
+        <select id="mood">
+            <option value="happy">Happy</option>
+            <option value="excited">Excited</option>
+            <option value="sad">Sad</option>
+            <option value="angry">Angry</option>
+        </select>
+
+        <button onclick="showGreeting()">Show Greeting</button>
+
+        <div id="message" class="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

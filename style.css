@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f8ff;
+    padding: 40px;
+}
+
+.container {
+    max-width: 450px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Input styling */
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+}
+
+/* Button animation */
+button {
+    padding: 12px 25px;
+    background: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #023e8a;
+    transform: scale(1.05);
+}
+
+/* Message box */
+.message {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+/* Fade-in animation class */
+.show {
+    opacity: 1;
+    animation: pop 0.6s ease;
+}
+
+/* Small pop-up animation */
+@keyframes pop {
+    0% { transform: scale(0.6); }
+    60% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
